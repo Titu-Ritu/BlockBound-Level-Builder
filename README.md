@@ -2,6 +2,10 @@
 
 A companion Roblox experience for designing levels for [BlockBound](../BlockBound). Players paint levels on a grid and publish them straight into the game. It's built with Luau, in about 1,450 lines.
 
+[![Watch the BlockBound Level Builder demo](https://img.youtube.com/vi/yAkZPcfGiSk/maxresdefault.jpg)](https://www.youtube.com/watch?v=yAkZPcfGiSk)
+
+*Click the image to watch the demo on YouTube.*
+
 ## Features
 
 - **Grid editor:** brush, box and eraser tools, with panning and zooming. Left-drag paints, right-drag erases and middle-drag pans.
